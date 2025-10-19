@@ -33,9 +33,9 @@ dotnet run
 
 ```bash
 dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 8.*
-dotnet add package Microsoft.EntityFrameworkCore.Sqlite --version 8.*
-dotnet add package Microsoft.EntityFrameworkCore.Tools --version 8.*
-dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 8.*
+dotnet add package Microsoft.EntityFrameworkCore.Sqlite --version 8.0.10
+dotnet add package Microsoft.EntityFrameworkCore.Tools --version 8.0.10
+dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 8.0.2
 dotnet add package Swashbuckle.AspNetCore --version 6.*
 
 
